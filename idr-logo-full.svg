@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 80" width="340" height="80">
+  <defs>
+    <linearGradient id="faceTop2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#FF6B1A;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#E8500A;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="faceRight2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#C23D00;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#A33200;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+
+  <!-- Cube front face -->
+  <polygon points="14,28 40,14 40,52 14,66" fill="#1A1A1A"/>
+  <!-- Cube right face -->
+  <polygon points="40,14 66,28 66,66 40,52" fill="url(#faceRight2)"/>
+  <!-- Cube top face -->
+  <polygon points="14,28 40,14 66,28 40,42" fill="url(#faceTop2)"/>
+
+  <!-- Risk alert mark on front face -->
+  <line x1="26" y1="36" x2="36" y2="56" stroke="#FF6B1A" stroke-width="2.5" stroke-linecap="round" opacity="0.85"/>
+  <circle cx="36" cy="58" r="2" fill="#FF6B1A" opacity="0.85"/>
+
+  <!-- IDR logotype -->
+  <text x="82" y="38" font-family="Georgia, 'Times New Roman', serif" font-size="26" font-weight="700" letter-spacing="3" fill="#1A1A1A">IDR</text>
+  <!-- Divider -->
+  <line x1="82" y1="44" x2="226" y2="44" stroke="#FF6B1A" stroke-width="1.5"/>
+  <!-- Full name -->
+  <text x="82" y="60" font-family="Georgia, 'Times New Roman', serif" font-size="10.5" letter-spacing="1.8" fill="#444444">INSTITUTE OF DIGITAL RISK</text>
+</svg>
